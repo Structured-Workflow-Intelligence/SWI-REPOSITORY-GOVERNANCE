@@ -2,7 +2,7 @@
 
 import unittest
 
-from swi_component import (
+from swi_repository_governance import (
     AUTHORITY,
     PRODUCTION_AUTHORIZED,
     component_profile,
